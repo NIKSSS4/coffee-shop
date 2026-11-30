@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coffea coffee shop — special coffee, desserts and freshly roasted coffee beans.">
+  <title>Coffea — Coffee Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="home">
+  <a class="logo" href="#home">coff<span>e</span>a</a>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav class="nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#coffee">Coffee</a><a href="#bakery">Bakery</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#footer">Login</a></nav>
+  <a class="search" href="#shop" aria-label="Search">⌕</a>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><span class="overline">WELCOME</span><h1>We serve the<br>richest coffee in<br>the city!</h1><p>Lorem ipsum dolor sit amet, consectetur adipiscing<br class="desktop"> elit, sed do eiusmod tempor.</p><a class="button button-light" href="#coffee">Order Now</a></div>
+    <div class="hero-photo" role="img" aria-label="Coffee cup with latte art and roasted coffee beans"></div>
+  </section>
+  <section class="categories" aria-label="Coffee categories">
+    <a href="#coffee"><span class="cat-icon">☕</span><span>Hot Coffee</span></a><a href="#coffee"><span class="cat-icon">♨</span><span>Cold Coffee</span></a><a href="#coffee"><span class="cat-icon">▤</span><span>Cup Coffee</span></a><a href="#bakery"><span class="cat-icon">▱</span><span>Dessert</span></a>
+  </section>
+  <section class="products-section" id="coffee">
+    <h2 class="section-title">OUR SPECIAL COFFEE</h2>
+    <div class="carousel-wrap"><button class="arrow prev" aria-label="Previous coffee">‹</button><div class="product-track" id="coffee-track">
+      <article class="product"><div class="product-image"><img src="img/coffee-1.jpg" alt="White cup of espresso on a saucer"><button class="heart" aria-label="Add Lungo coffee to favourites">♡</button></div><h3>Lungo coffee</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><b>Rs. 200</b><a href="#newsletter">Order Now</a></div></article>
+      <article class="product"><div class="product-image"><img src="img/coffee-2.jpg" alt="Coffee cup surrounded by green leaves"><button class="heart" aria-label="Add Lungo coffee to favourites">♡</button></div><h3>Lungo coffee</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><b>Rs. 200</b><a href="#newsletter">Order Now</a></div></article>
+      <article class="product"><div class="product-image"><img src="img/coffee-3.jpg" alt="Latte in a dark ceramic cup"><button class="heart" aria-label="Add Lungo coffee to favourites">♡</button></div><h3>Lungo coffee</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><b>Rs. 200</b><a href="#newsletter">Order Now</a></div></article>
+      <article class="product"><div class="product-image"><img src="img/coffee-4.jpg" alt="Coffee with creamy latte art"><button class="heart" aria-label="Add Lungo coffee to favourites">♡</button></div><h3>Lungo coffee</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><b>Rs. 200</b><a href="#newsletter">Order Now</a></div></article>
+    </div><button class="arrow next" aria-label="Next coffee">›</button></div>
+  </section>
+  <section class="products-section dessert-section" id="bakery">
+    <h2 class="section-title">OUR SPECIAL DESSERT</h2>
+    <div class="carousel-wrap"><button class="arrow prev" aria-label="Previous desserts">‹</button><div class="product-track">
+      <article class="product"><div class="product-image"><img src="img/dessert-1.jpg" alt="Two small coffees on a wooden table"><button class="heart" aria-label="Add dessert to favourites">♡</button></div><h3>Lungo coffee</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><b>Rs. 200</b><a href="#newsletter">Order Now</a></div></article>
+      <article class="product"><div class="product-image"><img src="img/dessert-2.jpg" alt="Coffee served on a rustic table"><button class="heart" aria-label="Add dessert to favourites">♡</button></div><h3>Lungo coffee</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><b>Rs. 200</b><a href="#newsletter">Order Now</a></div></article>
+      <article class="product"><div class="product-image"><img src="img/dessert-3.jpg" alt="Latte art in a white cup"><button class="heart" aria-label="Add dessert to favourites">♡</button></div><h3>Lungo coffee</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><b>Rs. 200</b><a href="#newsletter">Order Now</a></div></article>
+      <article class="product"><div class="product-image"><img src="img/dessert-4.jpg" alt="Coffee cup on a cafe table"><button class="heart" aria-label="Add dessert to favourites">♡</button></div><h3>Lungo coffee</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><b>Rs. 200</b><a href="#newsletter">Order Now</a></div></article>
+    </div><button class="arrow next" aria-label="Next desserts">›</button></div>
+  </section>
+  <section class="beans-banner"><div class="beans-left" role="img" aria-label="Fresh roasted coffee beans"></div><div class="beans-text"><h2>Check Out Our Best<br>Coffee Beans</h2><a class="button button-dark" href="#shop">Explore Our Products&nbsp; »</a></div><div class="beans-right" role="img" aria-label="Coffee beans"></div></section>
+  <section class="reviews" id="about"><h2>Come and Join<br><span>OUR HAPPY CUSTOMERS</span></h2><div class="review-grid">
+    <article class="review"><div class="review-head"><img src="img/avatar-1.jpg" alt="Customer portrait"><div><b>James Smith</b><small>Entrepreneur</small></div><span class="stars">★★★★★</span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ac sem at nisl consectetur posuere. Integer posuere, sapien vitae tincidunt feugiat, erat neque.</p></article>
+    <article class="review"><div class="review-head"><img src="img/avatar-2.jpg" alt="Customer portrait"><div><b>James Smith</b><small>Entrepreneur</small></div><span class="stars">★★★★★</span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ac sem at nisl consectetur posuere. Integer posuere, sapien vitae tincidunt feugiat, erat neque.</p></article>
+    <article class="review"><div class="review-head"><img src="img/avatar-3.jpg" alt="Customer portrait"><div><b>James Smith</b><small>Entrepreneur</small></div><span class="stars">★★★★★</span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ac sem at nisl consectetur posuere. Integer posuere, sapien vitae tincidunt feugiat, erat neque.</p></article>
+  </div><div class="dots"><span></span><span></span><span></span></div></section>
+  <section class="newsletter" id="newsletter"><div class="newsletter-content"><h2>Join in and get 15% off!</h2><p>Subscribe to our newsletter to get 15% off discount code.</p><form class="subscribe"><label class="email-field"><span>✉</span><input type="email" placeholder="Email address" aria-label="Email address" required></label><button class="button button-dark" type="submit">Subscribe</button><small class="message" aria-live="polite"></small></form></div></section>
+</main>
+<footer class="footer" id="footer"><div class="footer-grid"><a class="footer-logo" href="#home">Coff<span>ee</span></a><div><h3>PRIVACY</h3><a href="#footer">Terms of use</a><a href="#footer">Privacy policy</a><a href="#footer">Cookies</a></div><div><h3>SERVICES</h3><a href="#shop">Shop</a><a href="#shop">Order ahead</a><a href="#coffee">Menu</a></div><div><h3>ABOUT US</h3><a href="#about">Find a location</a><a href="#about">About us</a><a href="#about">Our story</a></div><div><h3>INFORMATION</h3><a href="#footer">Plans &amp; pricing</a><a href="#footer">Sell your products</a><a href="#footer">Jobs</a></div><div><h3>SOCIAL MEDIA</h3><div class="social"><a href="#footer" aria-label="X">𝕏</a><a href="#footer" aria-label="Instagram">◎</a><a href="#footer" aria-label="Facebook">f</a><a href="#footer" aria-label="LinkedIn">in</a></div></div></div><p class="copyright">© 2026 Coffea Coffee Shop</p></footer>
+<script src="script.js"></script>
+</body></html>
