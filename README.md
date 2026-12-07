@@ -1,15 +1,12 @@
-# Coffea — Veronika
+# Coffea — Coffee Shop
 
-Responsive coffee-shop landing page built with HTML, CSS and JavaScript.
+Учебная вёрстка по предоставленному макету Figma Coffea.
 
-## Project files
-- `index.html` — page structure
-- `styles.css` — styles and responsive layout
-- `script.js` — mobile menu, carousel and newsletter interactions
-- `img/` — all image assets stored locally in the project
+## Структура проекта
+- `index.html` — разметка главной страницы
+- `styles/style.css` — оформление и адаптивные стили
+- `js/script.js` — мобильное меню, избранное, карусели и форма подписки
+- `img/` — изображения товаров, баннера, декора и отзывов
 
-## Run
-Open `index.html` in a browser. Images are local and do not require an external image service. Google Fonts are loaded online; system fallback fonts are included.
-
-## Image note
-The hero image is a locally generated project visual. Product thumbnails and small testimonial portraits are locally cropped from the visual reference reconstruction supplied during the project. They are not the original exported Figma assets.
+## Запуск
+Откройте `index.html` в браузере или опубликуйте репозиторий через GitHub Pages. Google Fonts подключаются при наличии интернета.

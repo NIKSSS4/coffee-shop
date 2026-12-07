@@ -6,14 +6,22 @@
   <title>Coffea — Coffee Shop</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
 <header class="header" id="home">
   <a class="logo" href="#home">coff<span>e</span>a</a>
   <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
   <nav class="nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#coffee">Coffee</a><a href="#bakery">Bakery</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#footer">Login</a></nav>
-  <a class="search" href="#shop" aria-label="Search">⌕</a>
+  <div class="header-search">
+    <button class="search-toggle" type="button" aria-label="Open search" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    </button>
+    <form class="search-form" role="search">
+      <input type="search" placeholder="Search coffee..." aria-label="Search the page">
+      <button type="submit">Search</button>
+    </form>
+  </div>
 </header>
 <main>
   <section class="hero">
@@ -21,7 +29,10 @@
     <div class="hero-photo" role="img" aria-label="Coffee cup with latte art and roasted coffee beans"></div>
   </section>
   <section class="categories" aria-label="Coffee categories">
-    <a href="#coffee"><span class="cat-icon">☕</span><span>Hot Coffee</span></a><a href="#coffee"><span class="cat-icon">♨</span><span>Cold Coffee</span></a><a href="#coffee"><span class="cat-icon">▤</span><span>Cup Coffee</span></a><a href="#bakery"><span class="cat-icon">▱</span><span>Dessert</span></a>
+    <a href="#coffee"><svg class="cat-icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 14h22v12a8 8 0 0 1-8 8h-6a8 8 0 0 1-8-8V14Z"/><path d="M30 17h3a5 5 0 0 1 0 10h-4M5 37h30M14 9c-2-2 2-3 0-6M22 9c-2-2 2-3 0-6"/></svg><span>Hot Coffee</span></a>
+    <a href="#coffee"><svg class="cat-icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M10 8h20l-2 28H12L10 8Z"/><path d="M9 8h22M13 14h14M14 20h12M16 3h8"/></svg><span>Cold Coffee</span></a>
+    <a href="#coffee"><svg class="cat-icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 12h24l-3 25H11L8 12Z"/><path d="M7 12h26M12 5h16M12 21h16"/></svg><span>Cup Coffee</span></a>
+    <a href="#bakery"><svg class="cat-icon" viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="10" width="30" height="25" rx="3"/><path d="M5 25h30M10 10V6h5v4M25 10V6h5v4M12 25c2-7 5-7 8 0 3-7 6-7 8 0"/></svg><span>Dessert</span></a>
   </section>
   <section class="products-section" id="coffee">
     <h2 class="section-title">OUR SPECIAL COFFEE</h2>
@@ -41,14 +52,14 @@
       <article class="product"><div class="product-image"><img src="img/dessert-4.jpg" alt="Coffee cup on a cafe table"><button class="heart" aria-label="Add dessert to favourites">♡</button></div><h3>Lungo coffee</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><b>Rs. 200</b><a href="#newsletter">Order Now</a></div></article>
     </div><button class="arrow next" aria-label="Next desserts">›</button></div>
   </section>
-  <section class="beans-banner"><div class="beans-left" role="img" aria-label="Fresh roasted coffee beans"></div><div class="beans-text"><h2>Check Out Our Best<br>Coffee Beans</h2><a class="button button-dark" href="#shop">Explore Our Products&nbsp; »</a></div><div class="beans-right" role="img" aria-label="Coffee beans"></div></section>
+  <section class="beans-banner" id="shop"><div class="beans-left" role="img" aria-label="Fresh roasted coffee beans"></div><div class="beans-text"><h2>Check Out Our Best<br>Coffee Beans</h2><a class="button button-dark" href="#shop">Explore Our Products&nbsp; »</a></div><div class="beans-right" role="img" aria-label="Coffee beans"></div></section>
   <section class="reviews" id="about"><h2>Come and Join<br><span>OUR HAPPY CUSTOMERS</span></h2><div class="review-grid">
-    <article class="review"><div class="review-head"><img src="img/avatar-1.jpg" alt="Customer portrait"><div><b>James Smith</b><small>Entrepreneur</small></div><span class="stars">★★★★★</span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ac sem at nisl consectetur posuere. Integer posuere, sapien vitae tincidunt feugiat, erat neque.</p></article>
-    <article class="review"><div class="review-head"><img src="img/avatar-2.jpg" alt="Customer portrait"><div><b>James Smith</b><small>Entrepreneur</small></div><span class="stars">★★★★★</span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ac sem at nisl consectetur posuere. Integer posuere, sapien vitae tincidunt feugiat, erat neque.</p></article>
-    <article class="review"><div class="review-head"><img src="img/avatar-3.jpg" alt="Customer portrait"><div><b>James Smith</b><small>Entrepreneur</small></div><span class="stars">★★★★★</span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ac sem at nisl consectetur posuere. Integer posuere, sapien vitae tincidunt feugiat, erat neque.</p></article>
+    <article class="review"><div class="review-head"><img src="img/avatar-1.jpg" alt="James Smith, customer"><div><b>James Smith</b><small>Entrepreneur</small></div><span class="stars" aria-label="4 out of 5 stars"><span>★</span><span>★</span><span>★</span><span>★</span><span class="star-muted">★</span></span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ac sem at nisl consectetur posuere. Integer posuere, sapien vitae tincidunt feugiat, erat neque.</p></article>
+    <article class="review"><div class="review-head"><img src="img/avatar-2.jpg" alt="James Smith, customer"><div><b>James Smith</b><small>Entrepreneur</small></div><span class="stars" aria-label="5 out of 5 stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ac sem at nisl consectetur posuere. Integer posuere, sapien vitae tincidunt feugiat, erat neque.</p></article>
+    <article class="review"><div class="review-head"><img src="img/avatar-3.jpg" alt="James Smith, customer"><div><b>James Smith</b><small>Entrepreneur</small></div><span class="stars" aria-label="3 out of 5 stars"><span>★</span><span>★</span><span>★</span><span class="star-muted">★</span><span class="star-muted">★</span></span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ac sem at nisl consectetur posuere. Integer posuere, sapien vitae tincidunt feugiat, erat neque.</p></article>
   </div><div class="dots"><span></span><span></span><span></span></div></section>
-  <section class="newsletter" id="newsletter"><div class="newsletter-content"><h2>Join in and get 15% off!</h2><p>Subscribe to our newsletter to get 15% off discount code.</p><form class="subscribe"><label class="email-field"><span>✉</span><input type="email" placeholder="Email address" aria-label="Email address" required></label><button class="button button-dark" type="submit">Subscribe</button><small class="message" aria-live="polite"></small></form></div></section>
+  <section class="newsletter" id="newsletter"><div class="newsletter-decor left" aria-hidden="true"></div><div class="newsletter-decor right" aria-hidden="true"></div><div class="newsletter-content"><h2>Join in and get 15% off!</h2><p>Subscribe to our newsletter to get 15% off discount code.</p><form class="subscribe"><label class="email-field"><span>✉</span><input type="email" placeholder="Email address" aria-label="Email address" required></label><button class="button button-dark" type="submit">Subscribe</button><small class="message" aria-live="polite"></small></form></div></section>
 </main>
-<footer class="footer" id="footer"><div class="footer-grid"><a class="footer-logo" href="#home">Coff<span>ee</span></a><div><h3>PRIVACY</h3><a href="#footer">Terms of use</a><a href="#footer">Privacy policy</a><a href="#footer">Cookies</a></div><div><h3>SERVICES</h3><a href="#shop">Shop</a><a href="#shop">Order ahead</a><a href="#coffee">Menu</a></div><div><h3>ABOUT US</h3><a href="#about">Find a location</a><a href="#about">About us</a><a href="#about">Our story</a></div><div><h3>INFORMATION</h3><a href="#footer">Plans &amp; pricing</a><a href="#footer">Sell your products</a><a href="#footer">Jobs</a></div><div><h3>SOCIAL MEDIA</h3><div class="social"><a href="#footer" aria-label="X">𝕏</a><a href="#footer" aria-label="Instagram">◎</a><a href="#footer" aria-label="Facebook">f</a><a href="#footer" aria-label="LinkedIn">in</a></div></div></div><p class="copyright">© 2026 Coffea Coffee Shop</p></footer>
-<script src="script.js"></script>
+<footer class="footer" id="footer"><div class="footer-grid"><a class="footer-logo" href="#home">COFFEE</a><div><h3>PRIVACY</h3><a href="#footer">Terms of use</a><a href="#footer">Privacy policy</a><a href="#footer">Cookies</a></div><div><h3>SERVICES</h3><a href="#shop">Shop</a><a href="#shop">Order ahead</a><a href="#coffee">Menu</a></div><div><h3>ABOUT US</h3><a href="#about">Find a location</a><a href="#about">About us</a><a href="#about">Our story</a></div><div><h3>INFORMATION</h3><a href="#footer">Plans &amp; pricing</a><a href="#footer">Sell your products</a><a href="#footer">Jobs</a></div><div><h3>SOCIAL MEDIA</h3><div class="social"><a href="#footer" aria-label="X">𝕏</a><a href="#footer" aria-label="Instagram">◎</a><a href="#footer" aria-label="Facebook">f</a><a href="#footer" aria-label="LinkedIn">in</a></div></div></div></footer>
+<script src="js/script.js"></script>
 </body></html>
