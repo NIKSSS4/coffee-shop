@@ -1,12 +1,5 @@
-# Coffea — Coffee Shop
+# Coffea — Figma-aligned coffee shop page
 
-Учебная вёрстка по предоставленному макету Figma Coffea.
+Open `index.html` in a browser. The project keeps all image assets local in `img/`, with CSS in `styles/style.css` and interactions in `js/script.js`.
 
-## Структура проекта
-- `index.html` — разметка главной страницы
-- `styles/style.css` — оформление и адаптивные стили
-- `js/script.js` — мобильное меню, избранное, карусели и форма подписки
-- `img/` — изображения товаров, баннера, декора и отзывов
-
-## Запуск
-Откройте `index.html` в браузере или опубликуйте репозиторий через GitHub Pages. Google Fonts подключаются при наличии интернета.
+This revision tightens the vertical spacing after the dessert cards and between the bean banner and reviews, and makes the footer Social Media heading and its four icons heavier/larger to match the supplied Figma reference.
